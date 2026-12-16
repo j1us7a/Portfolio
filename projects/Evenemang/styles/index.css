@@ -1,0 +1,33 @@
+#choir {
+    grid-area: 1/1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+#choir img {
+    width: 100%;
+    border-radius: 8px;
+}
+#intro {
+    margin: 5px 0 0 0;
+    grid-area: 2/1;
+}
+#info {
+    margin: 7vh 0 0 0;
+    grid-area: 1/1;
+}
+
+@media (min-width: 768px){
+    #choir img {
+        height: fit-content;
+        border-radius: 16px;
+    }
+    #intro {
+        margin: 0;
+        height: fit-content;
+    }
+    #info {
+        margin: 0;
+        height: fit-content;
+    }
+}
